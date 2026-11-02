@@ -514,7 +514,7 @@ class SingBoxLxComponentRepository(
         private const val COMPONENT_INFO_PATH = "$COMPONENT_INFO_DIR/component.json"
         private const val COMPONENT_INFO_TMP_PATH = "$COMPONENT_INFO_PATH.tmp"
         private const val COMPONENT_INFO_BACKUP_PATH = "$COMPONENT_INFO_PATH.bak"
-        private const val DOWNLOAD_URL = "https://github.com/GAME-OVER-op/ZDT-D/releases/download/Technical_Assets/$ARCHIVE_FILE"
+        private const val DOWNLOAD_URL = "https://github.com/xteamlyer/ZDT-D/releases/download/Technical_Assets/$ARCHIVE_FILE"
         private const val MIN_EXPECTED_ARCHIVE_BYTES = 1_000_000L
         private const val MAX_EXPECTED_ARCHIVE_BYTES = 128L * 1024L * 1024L
         private const val MIN_EXPECTED_BINARY_BYTES = 1_000_000L
